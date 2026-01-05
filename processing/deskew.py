@@ -1,10 +1,7 @@
 # ==========================
 # processing/deskew.py
 # ==========================
-"""
-Advanced deskew module with 3D perspective correction
-Handles rotation detection (90°, 180°, 270°) and skew correction
-"""
+
 try:
     import cv2
 except Exception as e:
