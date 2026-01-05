@@ -1,0 +1,11 @@
+numpy
+Pillow
+PyQt5
+scipy
+scikit-image
+deskew
+numpy
+Pillow
+PyQt5
+scipy
+scikit-image
